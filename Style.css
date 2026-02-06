@@ -1,0 +1,591 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+
+.navbar {
+    background: #ffb9c8;
+    width: 100%;
+    padding: 25px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 150px;
+}
+
+.logo {
+    padding-left: 60px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h2 {
+    font-family: "Titan One";
+    font-size: 38px;
+    color: #c2002f;
+
+}
+
+nav a {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #8a0022;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c2002f;
+    font-weight: bold;
+}
+
+.buy-btn {
+    font-family: Arial, Helvetica, sans-serif;
+    background: white;
+    color: #c2002f;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid #fff;
+}
+
+.hero {
+    width: 100%;
+    background: #ffb9c8;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 150px;
+    align-items: center;
+    padding-right: 150px;
+}
+
+.left h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    color: white;
+    font-family: "Titan One";
+}
+
+.left h1 span {
+    font-size: 55px;
+    color: #c2002f;
+    font-family: "Titan One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.buttons {
+    margin: 25px 0;
+}
+
+.btn-red {
+    font-weight: bold;
+    background: #c2002f;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    margin-right: 10px;
+}
+
+.btn-white {
+    font-weight: bold;
+    background: white;
+    color: #c2002f;
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+}
+
+.milk {
+    display: flex;
+}
+
+.desc {
+    margin-top: 60px;
+    color: #ffff;
+}
+
+
+.center-img {
+    position: relative;
+}
+
+.circle2 {
+    width: 450px;
+    height: 450px;
+    background: #ffa8ba;
+    border-radius: 50%;
+    position: absolute;
+    z-index: 1;
+}
+
+.center-img img {
+    width: 190px;
+    z-index: 2;
+    position: relative;
+    margin-left: 120px;
+}
+
+
+.right {
+    text-align: center;
+    margin-right: 50px;
+}
+
+.stat h2 {
+    font-size: 50px;
+    color: #c2002f;
+    font-family: "Titan One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.stat p {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.products-section {
+    width: 100%;
+    text-align: center;
+    padding: 60px 0;
+    background: #fff;
+    font-family: "Titan One", sans-serif;
+}
+
+.subtitle {
+    color: rgb(255, 165, 186);
+    font-family: "Titan One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin-bottom: 5px;
+}
+
+.title {
+    color: #ff003c;
+    font-size: 48px;
+    font-family: "Titan One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin-bottom: 50px;
+}
+
+.products-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    width: 300px;
+    padding-bottom: 25px;
+    margin-top: 100px;
+    border-radius: 25px;
+    position: relative;
+    color: #fff;
+    text-align: center;
+}
+
+.img-box {
+    margin-right: 100%;
+}
+
+.img-box>img {
+
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: -150px;
+
+}
+
+.pink-card {
+    background: #ffb6c9;
+}
+
+.peach-card {
+    background: #ffd2a1;
+}
+
+.green-card {
+    background: #c8efb1;
+}
+
+.circle {
+    justify-content: center;
+    align-items: center;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+
+
+.product-card h2 {
+    padding: 0px 50px 0px 50px;
+    font-size: 30px;
+    font-weight: 300;
+    margin-top: 70px;
+}
+
+.dots {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.product-card p {
+    padding: 0px 50px 0px 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.card-btn {
+    border: none;
+    background: white;
+    color: #ff356b;
+    font-size: 22px;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+
+.made-sec {
+    background-color: #fdf5f6;
+    width: 100%;
+    height: 1350px;
+    padding: 150px;
+}
+
+.made-sec .subtitle {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.made-sec .title {
+    text-align: center;
+    font-size: 58px;
+    font-weight: 400;
+}
+
+.made-detail {
+    margin: 60px 160px 60px 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.made-decs .p-1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.made-decs .p-2 {
+    font-family: "DM Sans";
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 25px;
+}
+
+.p-3 {
+    margin-top: 50PX;
+    margin-bottom: 25px;
+}
+
+.made-decs>a {
+    color: #c2002f;
+    text-decoration: none;
+}
+
+.card-d {
+    margin: 60px 200px 60px 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-1-d>h2 {
+    font-family: "Titan One";
+    font-size: 58px;
+    font-weight: 400;
+    line-height: 66px;
+    color: rgb(212, 20, 67);
+    margin-bottom: 20px;
+}
+
+.card-1-d>p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 28px;
+    color: rgb(0, 0, 0);
+}
+
+.card-2-d>h2 {
+    font-family: "Titan One";
+    font-size: 58px;
+    font-weight: 400;
+    line-height: 66px;
+    color: rgb(212, 20, 67);
+    margin-bottom: 20px;
+}
+
+.card-2-d>p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 28px;
+    color: rgb(0, 0, 0);
+}
+
+.card-3-d>h2 {
+    font-family: "Titan One";
+    font-size: 58px;
+    font-weight: 400;
+    line-height: 66px;
+    color: rgb(212, 20, 67);
+    margin-bottom: 20px;
+}
+
+.card-3-d>p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 28px;
+    color: rgb(0, 0, 0);
+}
+
+.bottom-img {
+    width: 100%;
+
+}
+
+.price {
+    background-color: #fdf5f6;
+    width: 100%;
+    height: 500px;
+    margin-top: 600px;
+    position: relative;
+
+}
+
+.box-card {
+
+    width: 100%;
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    position: absolute;
+    top: -250px;
+
+}
+
+
+.price-card-1 {
+    background-color: #fff;
+    width: 300px;
+    height: 500px;
+    border-radius: 25px;
+    padding: 50px 25px;
+    box-shadow: 0px 3px 8px gray;
+
+
+}
+
+.price-card-2 {
+    background-color: #fff;
+    width: 300px;
+    height: 500px;
+    border-radius: 25px;
+    padding: 50px 25px;
+    box-shadow: 0px 3px 8px gray;
+
+}
+
+.price-card-3 {
+    background-color: #fff;
+    width: 300px;
+    height: 500px;
+    border-radius: 25px;
+    padding: 50px 25px;
+    box-shadow: 0px 3px 8px gray;
+
+}
+
+.card-btn-a {
+    background-color: #f0dbaf;
+    color: #fff;
+    width: 100%;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-family: "Times New Roman";
+    font-size: 16px;
+    font-weight: 500;
+    line-height: normal;
+    border: none;
+}
+
+.card-btn-2 {
+    background-color: #c5e898;
+    color: #fff;
+    width: 100%;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-family: "Times New Roman";
+    font-size: 16px;
+    font-weight: 500;
+    line-height: normal;
+    border: none;
+}
+
+.price-card-1>h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 30px;
+    padding: 5px;
+}
+
+.price-card-1>p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+    color: rgb(144, 126, 130);
+    padding: 5px;
+
+}
+
+.price-card-1>h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    color: rgb(212, 20, 67);
+    padding: 5px;
+}
+
+.price-card-2>h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 30px;
+    padding: 5px;
+}
+
+.price-card-2>p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+    color: rgb(144, 126, 130);
+    padding: 5px;
+
+}
+
+.price-card-2>h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    color: rgb(212, 20, 67);
+    padding: 5px;
+}
+
+.price-card-3>h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 30px;
+    padding: 5px;
+}
+
+.price-card-3>p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+    color: rgb(144, 126, 130);
+    padding: 5px;
+
+}
+
+.price-card-3>h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    color: rgb(212, 20, 67);
+    padding: 5px;
+}
+
+.fotter{
+    background-color: #fdf5f6;
+    width: 100%;
+    height: 500px;
+
+}
+
+.fotter .btn-red {
+    margin-left: 40%;
+}
+
+.main-fotter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    gap: 50px;
+}
+
+.fotter1>h3 {
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 34px;
+    color: rgb(255, 165, 186);
+    margin-top: 50px;
+}
+
+.fotter1>h1 {
+    font-size: 58px;
+    font-weight: 400;
+    line-height: 66px;
+    color: rgb(212, 20, 67);
+}
+
+.fotter2>img {
+    margin: 50px 30px 5px 50px;
+}
+.fotter2>h2{
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 66px;
+}
+.f-span {
+    color: #c2002f;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 66px;
+}
